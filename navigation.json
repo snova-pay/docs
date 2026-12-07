@@ -34,6 +34,13 @@
           "path": "widget-integration",
           "file": "widget-integration.md",
           "description": "Установка виджета «Подписаться и сэкономить» на карточку товара на любом сайте"
+        },
+        {
+          "id": "marked-goods",
+          "title": "Маркированные товары",
+          "path": "marked-goods",
+          "file": "marked-goods.md",
+          "description": "Товары «Честного ЗНАКа»: два чека, коды при отгрузке, статус чека и возврат"
         }
       ]
     },
